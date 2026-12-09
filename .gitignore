@@ -9,3 +9,5 @@ public/pdfjs/
 public/vendor/
 docs/referencias/
 public/mediapipe/wasm/
+# Planilha da obra: fica só local (09/12/2026)
+docs/obra-dani.xlsx
